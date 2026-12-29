@@ -28,13 +28,13 @@
     "hono": "^4.13.28"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@cloudflare/vitest-pool-workers": "^0.23.0",
     "@types/node": "^26.6.12",
     "typescript": "^6.0.3",
     "vite": "^7.3.8",
     "vitest": "^4.1.12",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "pnpm": {
     "overrides": {
